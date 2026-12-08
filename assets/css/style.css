@@ -1,50 +1,86 @@
 :root {
-  color: #252d36;
-  background: #fcfcfb;
-  font: 100%/1.65 "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #263431;
+  background: #fdfefd;
+  font: 100%/1.7 system-ui, sans-serif;
 }
-body { margin: 0; }
+* { box-sizing: border-box; }
+body, p { margin: 0; }
+
 main {
-  max-width: 49rem;
+  width: min(45rem, calc(100% - 2.5rem));
   margin-inline: auto;
-  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 5vw, 3rem);
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+header {
+  display: grid;
+  grid-template-columns: clamp(8rem, 17vw, 10rem) minmax(0, 1fr);
+  grid-template-areas: "portrait name" "portrait specialty" "portrait details";
+  align-content: center;
+  column-gap: clamp(1.5rem, 4vw, 2.5rem);
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #d4dfda;
 }
 header img {
-  display: block;
-  width: clamp(8.25rem, 16vw, 11.5rem);
+  grid-area: portrait;
+  align-self: center;
+  width: 100%;
   height: auto;
-  border-radius: .3rem;
+  border-radius: .4rem;
 }
 h1 {
-  margin: 1.05rem 0 .25rem;
-  font: 500 clamp(2.4rem, 5vw, 3.35rem)/1.1 Georgia, serif;
-  letter-spacing: -.045em;
-  color: #192d3e;
-}
-p { margin: 0 0 1.15rem; }
-main > p { font-size: 1.0625rem; }
-.details {
+  grid-area: name;
+  align-self: end;
   margin: 0;
-  color: #53616b;
+  color: #182e29;
+  font: 500 clamp(2.5rem, 5vw, 3.6rem)/1.06 Georgia, serif;
+  letter-spacing: -.045em;
+}
+.specialty {
+  grid-area: specialty;
+  align-self: center;
+  max-width: 34ch;
+  margin-block: .65rem;
+  color: #435b53;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+.details {
+  grid-area: details;
+  font-size: .9375rem;
+  color: #53655e;
   overflow-wrap: anywhere;
 }
-.details span { padding-inline: .3rem; }
-.specialty {
-  margin: 1rem 0 1.5rem;
-  font: italic 1.25rem/1.45 Georgia, serif;
-  color: #465a68;
+.details span { margin-inline: .3rem; }
+
+main > p {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  margin-block: 0 1.15em;
 }
 a {
-  color: #175c83;
-  text-decoration-color: #98b9c9;
+  color: #14634c;
+  text-decoration-color: #8cb5a4;
   text-underline-offset: .18em;
 }
 a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
 footer {
-  margin-top: 1.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid #c6d2d8;
-  font: italic 1.125rem/1.6 Georgia, serif;
-  color: #374e60;
+  border-left: 2px solid #8bb8a5;
+  padding-left: 1.15rem;
+  margin-top: 2rem;
+  color: #40594e;
+  font: italic 1.15rem/1.55 Georgia, serif;
+}
+
+@media (max-width: 37rem) {
+  header {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "portrait" "name" "specialty" "details";
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  header img { width: 7.5rem; margin-bottom: 1.2rem; }
 }
