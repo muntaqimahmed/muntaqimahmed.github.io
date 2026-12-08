@@ -1,329 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Muntaqim Ahmed</title>
-
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Bootstrap Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-md sticky-top" aria-label="Primary navigation">
-    <div class="container-xxl">
-      <a href="#about" class="navbar-brand fw-semibold text-primary logo">muntaqim ar</a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div id="main-nav" class="collapse navbar-collapse justify-content-end align-items-center">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
-          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
-          <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
-          <li class="nav-item"><a class="nav-link" href="#presentations">Presentations</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="assets/pdf/Resume.pdf" type="application/pdf">CV (PDF)</a></li>
-        </ul>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Muntaqim Ahmed</a>
+      <nav aria-label="Main navigation"><a href="news.html">News</a> <a href="publications.html">Publications</a> <a href="presentations.html">Presentations</a> <a href="background.html">Background</a></nav>
     </div>
-  </nav>
-
-  <!-- MAIN -->
-  <main class="container my-4" id="main">
-  <h1 class="visually-hidden">Muntaqim Ahmed – CS PhD Student at the University of Massachusetts Lowell</h1>
-  <div class="row g-4">
-    <!-- SIDEBAR -->
-    <aside class="col-lg-3 col-md-4" aria-label="Sidebar">
-      <div class="card border-0 sidebar-card sticky-top">
-        <div class="card-body text-center">
-          <img src="assets/Images/headshot.jpg" alt="Portrait of Muntaqim Ahmed" class="avatar mb-3">
-          <div class="name te">Muntaqim Ahmed</div>
-          <div class="text-muted">CS PhD Student</div>
-          <div class="text-muted">University of Massachusetts Lowell</div>
-          <hr>
-          <!-- Social links list -->
-          <ul class="list-unstyled list-social text-start small mb-0">
-            <li class="mb-2"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i><span class="text-primary">Lowell, MA, USA</span></li>
-            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:muntaqimahmed@gmail.com">Email</a></li>
-            <li class="mb-2"><i class="bi bi-linkedin me-2" aria-hidden="true"></i><a href="https://www.linkedin.com/in/muntaqimahmed/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li class="mb-2"><i class="bi bi-github me-2" aria-hidden="true"></i><a href="https://www.github.com/muntaqimahmed" target="_blank" rel="noopener">GitHub</a></li>
-            <li><i class="bi bi-mortarboard me-2" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ&hl=en&authuser=1" target="_blank" rel="noopener">Google Scholar</a></li>
-          </ul>
-        </div>
-      </div>
-    </aside>
-
-    <!-- MAIN CONTENT -->
-    <section class="col-lg-9 col-md-8">
-
-      <!-- ABOUT -->
-      <section id="about" class="card section-card shadow-sm" aria-labelledby="about-heading">
-        <div class="card-body">
-          <h2 id="about-heading" class="mb-1 fw-semibold">
-            <span class="text-primary logo" id="element"></span>
-            <span>I'm Muntaqim Ahmed</span>
-          </h2>
-          <p class="mb-3 mt-3">
-            A PhD student in
-            <a href="https://www.uml.edu/sciences/computer-science/programs/doctorate.aspx">Computer Science</a>
-            at the University of Massachusetts Lowell, advised by
-            <a href="https://www.uml.edu/sciences/computer-science/people/ma-ruizhe.aspx">Dr. Ruizhe Ma</a>.
-            My research focuses on multimodal machine learning, computer vision, NLP, LLMs, and generative AI.
-          </p>
-
-          <div class="section-title">Research Interests:</div>
-          <ul class="mt-2 mb-0">
-            <li>Multimodal Machine Learning</li>
-            <li>Computer Vision</li>
-            <li>Natural Language Processing</li>
-            <li>Time Series Analysis</li>
-            <li>Generative AI</li>
-            <li>LLMs and VLMs</li>
-            <li>Clinical AI</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- NEWS -->
-      <section id="news" class="card section-card shadow-sm mt-4 news" aria-labelledby="news-heading">
-        <div class="card-body">
-          <div class="d-flex align-items-center mb-2">
-            <span class="badge-dot" aria-hidden="true"></span>
-            <h2 id="news-heading" class="h5 m-0">News</h2>
-          </div>
-          <ul class="list-unstyled m-0">
-            <li class="d-flex py-2 border-bottom"><span class="date me-3">2025.10</span><span>Completed IWS Project 1</span></li>
-            <li class="d-flex py-2 border-bottom"><span class="date me-3">2025.07</span><span>Completed Summer Project.</span></li>
-            <li class="d-flex py-2 border-bottom"><span class="date me-3">2025.07</span><span>Attended US OPEN 2025 Fan week.</span></li>
-            <li class="d-flex py-2 border-bottom"><span class="date me-3">2025.04</span><span>Completed PhD Qualification Requirements.</span></li>
-            <li class="d-flex py-2 border-bottom"><span class="date me-3">2025.04</span><span>Submitted two manuscripts.</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- PUBLICATIONS -->
-      <section id="publications" class="card section-card shadow-sm mt-4" aria-labelledby="publications-heading">
-        <div class="card-body">
-          <div class="d-flex align-items-center mb-3">
-            <i class="bi bi-journal-text me-2 text-primary fs-4" aria-hidden="true"></i>
-            <h2 id="publications-heading" class="h4 m-0 fw-bold">Publications</h2>
-          </div>
-
-          <div class="card mb-3 shadow-sm">
-            <div class="card-body">
-              <h3 class="card-title h5">Two is better than one: Improving radiological diagnosis with the fusion of Image and text modalities.</h3>
-              <p class="card-text"><em>Muntaqim Ahmed</em>, Ruizhe Ma</p>
-              <p class="card-text text-muted">The rapid development of multimodal machine learning (MML) has been a transformational paradigm that allows seamless integration of heterogeneous data sources toward a better understanding of health and disease.</p>
-              <a href="#" class="card-link">Under Review</a>
-            </div>
-          </div>
-
-          <div class="card mb-3 shadow-sm">
-            <div class="card-body">
-              <h3 class="card-title h5">Multimodal Machine Learning in Healthcare: A Methodological Review of Techniques and their Clinical Applications.</h3>
-              <p class="card-text"><em>Muntaqim Ahmed</em>, Ruizhe Ma</p>
-              <p class="card-text text-muted">Integration of deep learning in healthcare has revolutionized the analysis of complex, high-dimensional, and heterogeneous data. However, traditional single-modal approaches often fail to grasp the multi-faceted nature of human health, in which genetic, environmental, lifestyle, and physiological factors interact in complex ways.</p>
-              <a href="#" class="card-link">Under Review</a>
-            </div>
-          </div>
-
-          <div class="card mb-0 shadow-sm">
-            <div class="card-body">
-              <h3 class="card-title h5">Evaluating Raw and Decomposed Physiological Signals for Heart Rate Forecasting in Tactical Athletes</h3>
-              <p class="card-text"><em>Muntaqim Ahmed</em>, Ruizhe Ma</p>
-              <p class="card-text text-muted">This study evaluates the feasibility of short-term heart rate forecasting from wearable-derived physiological time series in tactical athletes. In particular, it examines whether decomposing signals into trend and residual components enhances predictive performance compared to modeling raw signals.</p>
-              <a href="#" class="card-link">Under Review</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PRESENTATIONS -->
-      <section id="presentations" class="card section-card shadow-sm mt-4" aria-labelledby="presentations-heading">
-        <div class="card-body">
-          <div class="d-flex align-items-center mb-3">
-            <i class="bi bi-easel2 me-2 text-primary fs-4" aria-hidden="true"></i>
-            <h2 id="presentations-heading" class="h4 m-0 fw-bold">Presentations</h2>
-          </div>
-          <div class="list-group shadow-sm">
-            <div class="list-group-item d-flex gap-3 align-items-start">
-              <span class="badge text-bg-primary align-self-center">Poster</span>
-              <div class="flex-grow-1">
-                <h3 class="fw-semibold h5 mb-0">Presented in IWS I class for the theme of 'What I wish I knew'</h3>
-                <div class="fst-italic">Discussed two points: SASS and Code Documentation.</div>
-                <div class="small mt-1"><a href="#" class="link-primary">PDF</a></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EDUCATION -->
-      <section id="education" class="card section-card shadow-sm mt-4" aria-labelledby="education-heading">
-        <div class="card-body">
-          <div class="d-flex align-items-center mb-3">
-            <i class="bi bi-journal-bookmark me-2 text-primary fs-4" aria-hidden="true"></i>
-            <h2 id="education-heading" class="h4 m-0 fw-bold">Education</h2>
-          </div>
-
-          <div class="card shadow-sm mb-3">
-            <div class="card-body">
-              <div class="d-flex justify-content-between">
-                <h3 class="card-title mb-1 h6">PhD in <span class="fw-semibold">Computer Science</span></h3>
-                <span class="text-muted small">2023 – Present</span>
-              </div>
-              <div class="text-muted">University of Massachusetts Lowell</div>
-            </div>
-          </div>
-
-          <div class="card shadow-sm mb-0">
-            <div class="card-body">
-              <div class="d-flex justify-content-between">
-                <h3 class="card-title mb-1 h6">M.S. in <span class="fw-semibold">Computer Science</span></h3>
-                <span class="text-muted small">2023 – 2025</span>
-              </div>
-              <div class="text-muted">University of Massachusetts Lowell</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section id="experience" class="card section-card shadow-sm mt-4" aria-labelledby="experience-heading">
-        <div class="card-body">
-          <div class="d-flex align-items-center mb-3">
-            <i class="bi bi-briefcase me-2 text-primary fs-4" aria-hidden="true"></i>
-            <h2 id="experience-heading" class="h4 m-0 fw-bold">Experience</h2>
-          </div>
-
-          <div class="card shadow-sm">
-            <div class="card-body">
-              <div class="d-flex flex-wrap align-items-baseline gap-2">
-                <h3 class="mb-0 h5">Graduate Research Assistant</h3>
-                <span class="text-muted">| University of Massachusetts Lowell</span>
-                <span class="ms-auto text-muted small">Aug 2023 – Present</span>
-              </div>
-
-              <div class="rule"></div>
-
-              <div class="mb-3">
-                <div class="fw-semibold mb-2"><span class="timeline-dot" aria-hidden="true"></span>Multimodal Learning</div>
-                <ul class="mb-0">
-                  <li>Developing multimodal models for classification and retrieval.</li>
-                  <li>Exploring fairness evaluation in VLMs.</li>
-                </ul>
-              </div>
-
-              <div class="mb-0">
-                <div class="fw-semibold mb-2"><span class="timeline-dot" aria-hidden="true"></span>Generative AI</div>
-                <ul class="mb-0">
-                  <li>Building diffusion/transformer models for synthetic data generation.</li>
-                  <li>Mitigating dataset imbalance.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
+  </header>
+  <main class="wrap" id="main">
+    <section id="about">
+      <img class="portrait" src="assets/Images/headshot.jpg" alt="Muntaqim Ahmed" width="200" height="200">
+      <h1 class="identity">Muntaqim Ahmed — <a href="mailto:muntaqimahmed@gmail.com">muntaqimahmed@gmail.com</a></h1>
+      <p><em>Multimodal machine learning and clinical AI researcher</em></p>
+      <p>I’m a <strong>PhD student in <a href="https://www.uml.edu/sciences/computer-science/programs/doctorate.aspx">Computer Science</a></strong> at the University of Massachusetts Lowell, advised by <a href="https://www.uml.edu/sciences/computer-science/people/ma-ruizhe.aspx">Dr. Ruizhe Ma</a>.</p>
+      <p>I study how machine learning models combine different kinds of data. My research includes using images and text together for radiological diagnosis and using physiological signals to forecast heart rate.</p>
+      <p>My interests span computer vision, natural language processing, time series analysis, generative AI, and large language and vision-language models.</p>
+      <p>You can find my work on my <a href="publications.html">publications page</a> and on <a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ">Google Scholar</a>.</p>
+      <h2>Get in touch</h2>
+      <p>Email me at <a href="mailto:muntaqimahmed@gmail.com">muntaqimahmed@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/muntaqimahmed/">LinkedIn</a> and <a href="https://github.com/muntaqimahmed">GitHub</a>.</p>
     </section>
-  </div>
+    <script>
+      // Keep bookmarks to sections of the original homepage working.
+      const destinations = {
+        '#news': 'news.html', '#publications': 'publications.html',
+        '#presentations': 'presentations.html', '#education': 'background.html#education',
+        '#experience': 'background.html#experience'
+      };
+      if (destinations[location.hash]) location.replace(destinations[location.hash]);
+    </script>
   </main>
-
-  <!-- FOOTER -->
-<footer class="bg-white border-top mt-5">
-  <div class="container py-4 text-center">
-    <p class="mb-1">&copy; 2025 Muntaqim Ahmed. All rights reserved.</p>
-    <div class="d-flex justify-content-center gap-3">
-      <a href="mailto:muntaqimahmed@gmail.com" class="text-decoration-none text-muted" aria-label="Email">
-        <i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden">Email</span>
-      </a>
-      <a href="https://www.linkedin.com/in/muntaqimahmed/" target="_blank" rel="noopener" class="text-decoration-none text-muted" aria-label="LinkedIn">
-        <i class="bi bi-linkedin" aria-hidden="true"></i><span class="visually-hidden">LinkedIn</span>
-      </a>
-      <a href="https://www.github.com/muntaqimahmed" target="_blank" rel="noopener" class="text-decoration-none text-muted" aria-label="GitHub">
-        <i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span>
-      </a>
-      <a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ&hl=en&authuser=1" target="_blank" rel="noopener" class="text-decoration-none text-muted" aria-label="Google Scholar">
-        <i class="bi bi-mortarboard" aria-hidden="true"></i><span class="visually-hidden">Google Scholar</span>
-      </a>
-    </div>
-  </div>
-</footer>
-
-
-  <!-- Typed.js -->
-  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-   
-    var typed = new Typed('#element', {
-      strings: [
-        '<span lang="en">Hello!</span>',
-        '<span lang="es">Hola!</span>',
-        '<span lang="fr">Bonjour!</span>',
-        '<span lang="hi">Namaste!</span>',
-        '<span lang="bn">হ্যালো!</span>'
-      ],
-      typeSpeed: 90,
-      backSpeed: 40,
-      backDelay: 1200,
-      startDelay: 500,
-      smartBackspace: true,
-      loop: true,
-      contentType: 'html'
-    });
-
-    
-  // Smooth scroll that always lands the section flush under the sticky navbar
-  document.querySelectorAll('.nav-link[href^="#"], .navbar-brand[href^="#"]').forEach(link => {
-    link.addEventListener('click', function(e) {
-      const hash = this.getAttribute('href');
-      const target = document.querySelector(hash);
-      if (!target) return;
-
-      e.preventDefault();
-
-      const nav = document.querySelector('.navbar');
-      const navHeight = nav ? Math.ceil(nav.getBoundingClientRect().height) : 0;
-
-      // Use viewport coords + pageYOffset instead of offsetTop
-      const y = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 8; // extra 8px breathing room
-      window.scrollTo({ top: y, behavior: 'smooth' });
-
-      // Update URL without causing a native jump
-      history.pushState(null, '', hash);
-
-      const mainNav = document.getElementById('main-nav');
-      const bsCollapse = mainNav ? bootstrap.Collapse.getInstance(mainNav) : null;
-      if (bsCollapse && getComputedStyle(mainNav).display !== 'none') {
-        bsCollapse.hide();
-      }
-    });
-  });
-
-
-  window.addEventListener('load', () => {
-    if (location.hash) {
-      const target = document.querySelector(location.hash);
-      const nav = document.querySelector('.navbar');
-      if (target && nav) {
-        const navHeight = Math.ceil(nav.getBoundingClientRect().height);
-        const y = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 8;
-        window.scrollTo({ top: y, behavior: 'auto' });
-      }
-    }
-  });
-  </script>
+  <footer><div class="wrap foot"><span>© Muntaqim Ahmed</span><span>Lowell, Massachusetts</span></div></footer>
 </body>
 </html>
