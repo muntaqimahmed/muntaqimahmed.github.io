@@ -1,75 +1,50 @@
 :root {
-  color: #20312f;
-  background: #fafcfb;
-  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #252d36;
+  background: #fcfcfb;
+  font: 100%/1.65 "Segoe UI", Helvetica, Arial, sans-serif;
 }
-* { box-sizing: border-box; }
 body { margin: 0; }
 main {
-  width: min(44rem, calc(100% - 3rem));
-  margin: 0 auto;
-  padding-block: clamp(2rem, 6vw, 5rem);
+  max-width: 49rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 5vw, 3rem);
 }
-.profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(7rem, 10rem);
-  align-items: center;
-  gap: 2rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid #bccdc7;
-  margin-bottom: 2rem;
-}
-h1, h2 {
-  margin: 0;
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  font-weight: 500;
+header img {
+  display: block;
+  width: clamp(8.25rem, 16vw, 11.5rem);
+  height: auto;
+  border-radius: .3rem;
 }
 h1 {
-  font-size: clamp(2.7rem, 6vw, 4.3rem);
-  letter-spacing: -.052em;
-  line-height: 1.05;
+  margin: 1.05rem 0 .25rem;
+  font: 500 clamp(2.4rem, 5vw, 3.35rem)/1.1 Georgia, serif;
+  letter-spacing: -.045em;
+  color: #192d3e;
 }
+p { margin: 0 0 1.15rem; }
+main > p { font-size: 1.0625rem; }
+.details {
+  margin: 0;
+  color: #53616b;
+  overflow-wrap: anywhere;
+}
+.details span { padding-inline: .3rem; }
 .specialty {
-  color: #365f56;
-  max-width: 31ch;
-  margin: .85rem 0 0;
-  font-size: 1.12rem;
-  line-height: 1.45;
-}
-.profile img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 50%;
-}
-main > p {
-  margin: 0 0 1.1em;
-  font-size: 1.0625rem;
-  line-height: 1.7;
+  margin: 1rem 0 1.5rem;
+  font: italic 1.25rem/1.45 Georgia, serif;
+  color: #465a68;
 }
 a {
-  color: #17644f;
-  text-decoration-color: #81ac9c;
-  text-underline-offset: .19em;
+  color: #175c83;
+  text-decoration-color: #98b9c9;
+  text-underline-offset: .18em;
 }
 a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-.contact {
-  margin-top: 2.25rem;
+footer {
+  margin-top: 1.75rem;
   padding-top: 1.25rem;
-  border-top: 1px solid #bccdc7;
-}
-h2 { font-size: 1.55rem; }
-.contact ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem 1.4rem;
-  padding: 0;
-  margin: .8rem 0 0;
-  list-style: none;
-  overflow-wrap: anywhere;
-}
-@media (max-width: 32rem) {
-  .profile { grid-template-columns: 1fr; gap: 1.1rem; }
-  .profile img { grid-row: 1; width: 6.75rem; }
+  border-top: 1px solid #c6d2d8;
+  font: italic 1.125rem/1.6 Georgia, serif;
+  color: #374e60;
 }
