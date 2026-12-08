@@ -1,43 +1,40 @@
-* { box-sizing: border-box; }
 body {
   margin: 0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
   background: #fdfdfd;
-  color: #17151a;
-  font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #111;
+  font: 1rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
-.wrap { width: min(46.25rem, calc(100% - 2rem)); margin-inline: auto; }
-header { border-top: 10px solid #401569; border-bottom: 10px solid #e5d3f6; }
-.bar, nav, .foot { display: flex; align-items: center; flex-wrap: wrap; }
-.bar { min-height: 56px; justify-content: space-between; gap: .5rem 1rem; }
-.brand { color: #424242; font-size: 1.625rem; font-weight: 300; letter-spacing: -.055rem; }
-nav { gap: .3rem 1rem; }
-nav a { color: inherit; font-size: .875rem; text-transform: uppercase; }
-nav a[aria-current] { text-decoration: underline; text-underline-offset: .3rem; }
-main { flex: 1; padding-block: 1.875rem 3rem; }
-a { color: #215fae; text-decoration: none; }
-a:hover { text-decoration: underline; }
-a:focus-visible { outline: 2px solid #401569; outline-offset: 3px; }
-.portrait { width: 200px; height: 200px; display: block; margin-bottom: 1rem; }
-h1, h2, h3, p, ul { margin: 0 0 1rem; }
-h1, h2, h3 { font-weight: 450; line-height: 1.25; }
-h1 { font-size: 2rem; }
-h2 { margin-top: 1.7rem; font-size: 1.45rem; }
-h3 { font-size: 1.15rem; }
-.identity { font-size: 1rem; font-style: italic; }
-article + article { border-top: 1px solid #dedbe2; padding-top: 1.25rem; margin-top: 1.25rem; }
-.meta, footer { color: #625d66; }
-ul { padding-left: 1.4rem; }
-.news { list-style: none; padding: 0; }
-.news li { display: grid; grid-template-columns: 6rem 1fr; gap: .7rem; padding-block: .6rem; border-bottom: 1px solid #e8e5eb; }
-footer { border-top: 1px solid #dedbe2; font-size: .9rem; }
-.foot { justify-content: space-between; gap: .75rem; padding-block: 1.5rem; }
-.skip { position: absolute; left: -10000px; }
-.skip:focus { top: 1rem; left: 1rem; background: white; padding: .5rem; }
-@media (max-width: 44rem) {
-  .bar { align-items: flex-start; flex-direction: column; padding-block: .6rem; }
-  nav { gap: .25rem .9rem; }
-  nav a { padding-block: .25rem; }
+
+main {
+  max-width: 46.25rem;
+  margin-inline: 1.25rem;
+  padding-block: 1.1875rem 2rem;
 }
+
+img {
+  display: block;
+  width: min(12.5rem, 100%);
+  height: auto;
+  margin-bottom: .9375rem;
+}
+
+h1, h2, p, ul {
+  margin: 0 0 .9375rem;
+}
+
+h1 {
+  font-family: inherit;
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 1.1875rem;
+  font-weight: 400;
+}
+
+ul { padding-left: 1.875rem; }
+a { color: #246bc4; text-decoration: none; }
+h1 a { color: inherit; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration: underline; }
