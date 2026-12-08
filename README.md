@@ -8,6 +8,6 @@ My single-page academic profile introduces my work on medical time series analys
 
 - Edit `index.html` to update the biography, research statement, or links.
 - Edit `assets/css/style.css` to adjust the typography, spacing, and responsive layout.
-- Replace `assets/Images/headshot.jpg` to change the portrait.
+- Replace `assets/Images/portrait.webp` to change the portrait.
 
 Open `index.html` in a browser to preview changes locally. GitHub Pages publishes the site when changes reach `main`.

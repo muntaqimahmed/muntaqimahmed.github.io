@@ -1,6 +1,6 @@
 :root {
-  color: #263431;
-  background: #fdfefd;
+  color: #243343;
+  background: #fcfdff;
   font: 100%/1.7 system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -20,7 +20,7 @@ header {
   column-gap: clamp(1.5rem, 4vw, 2.5rem);
   padding-bottom: 2rem;
   margin-bottom: 2rem;
-  border-bottom: 1px solid #d4dfda;
+  border-bottom: 1px solid #cdddeb;
 }
 header img {
   grid-area: portrait;
@@ -33,7 +33,7 @@ h1 {
   grid-area: name;
   align-self: end;
   margin: 0;
-  color: #182e29;
+  color: #142e4c;
   font: 500 clamp(2.5rem, 5vw, 3.6rem)/1.06 Georgia, serif;
   letter-spacing: -.045em;
 }
@@ -42,14 +42,14 @@ h1 {
   align-self: center;
   max-width: 34ch;
   margin-block: .65rem;
-  color: #435b53;
+  color: #3f5b76;
   font-size: 1.1rem;
   line-height: 1.45;
 }
 .details {
   grid-area: details;
   font-size: .9375rem;
-  color: #53655e;
+  color: #526579;
   overflow-wrap: anywhere;
 }
 .details span { margin-inline: .3rem; }
@@ -60,20 +60,22 @@ main > p {
   margin-block: 0 1.15em;
 }
 a {
-  color: #14634c;
-  text-decoration-color: #8cb5a4;
+  color: #155ca1;
+  text-decoration-color: #91b4d8;
   text-underline-offset: .18em;
 }
 a:hover { text-decoration-color: currentColor; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 footer {
-  border-left: 2px solid #8bb8a5;
+  border-left: 2px solid #83aed5;
   padding-left: 1.15rem;
   margin-top: 2rem;
-  color: #40594e;
+  color: #364f6c;
   font: italic 1.15rem/1.55 Georgia, serif;
 }
+
+main > .interests { margin: 1.5rem 0 0; }
 
 @media (max-width: 37rem) {
   header {
