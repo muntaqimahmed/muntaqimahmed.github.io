@@ -10,8 +10,8 @@
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html">Muntaqim Ahmed</a>
-      <nav aria-label="Main navigation"><a href="news.html">News</a> <a href="publications.html">Publications</a> <a href="presentations.html">Presentations</a> <a href="background.html">Background</a></nav>
+      <a class="brand" href="#about">Muntaqim Ahmed</a>
+      <nav aria-label="Main navigation"><a href="#news">News</a> <a href="#publications">Publications</a> <a href="#presentations">Presentations</a> <a href="#background">Background</a></nav>
     </div>
   </header>
   <main class="wrap" id="main">
@@ -22,19 +22,69 @@
       <p>I’m a <strong>PhD student in <a href="https://www.uml.edu/sciences/computer-science/programs/doctorate.aspx">Computer Science</a></strong> at the University of Massachusetts Lowell, advised by <a href="https://www.uml.edu/sciences/computer-science/people/ma-ruizhe.aspx">Dr. Ruizhe Ma</a>.</p>
       <p>I study how machine learning models combine different kinds of data. My research includes using images and text together for radiological diagnosis and using physiological signals to forecast heart rate.</p>
       <p>My interests span computer vision, natural language processing, time series analysis, generative AI, and large language and vision-language models.</p>
-      <p>You can find my work on my <a href="publications.html">publications page</a> and on <a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ">Google Scholar</a>.</p>
+      <p>You can find my work in the <a href="#publications">publications section</a> and on <a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ">Google Scholar</a>.</p>
       <h2>Get in touch</h2>
       <p>Email me at <a href="mailto:muntaqimahmed@gmail.com">muntaqimahmed@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/muntaqimahmed/">LinkedIn</a> and <a href="https://github.com/muntaqimahmed">GitHub</a>.</p>
     </section>
-    <script>
-      // Keep bookmarks to sections of the original homepage working.
-      const destinations = {
-        '#news': 'news.html', '#publications': 'publications.html',
-        '#presentations': 'presentations.html', '#education': 'background.html#education',
-        '#experience': 'background.html#experience'
-      };
-      if (destinations[location.hash]) location.replace(destinations[location.hash]);
-    </script>
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2025-10">Oct 2025</time><span>Completed IWS Project 1</span></li>
+        <li><time datetime="2025-07">Jul 2025</time><span>Completed Summer Project.</span></li>
+        <li><time datetime="2025-07">Jul 2025</time><span>Attended US OPEN 2025 Fan week.</span></li>
+        <li><time datetime="2025-04">Apr 2025</time><span>Completed PhD Qualification Requirements.</span></li>
+        <li><time datetime="2025-04">Apr 2025</time><span>Submitted two manuscripts.</span></li>
+      </ul>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <p><a href="https://scholar.google.com/citations?user=jt0ePE8AAAAJ">Google Scholar profile</a></p>
+      <article>
+        <h3>Two is better than one: Improving radiological diagnosis with the fusion of Image and text modalities.</h3>
+        <p><strong>Muntaqim Ahmed</strong>, Ruizhe Ma</p>
+        <p>The rapid development of multimodal machine learning (MML) has been a transformational paradigm that allows seamless integration of heterogeneous data sources toward a better understanding of health and disease.</p>
+        <p class="meta"><em>Under review</em></p>
+      </article>
+      <article>
+        <h3>Multimodal Machine Learning in Healthcare: A Methodological Review of Techniques and their Clinical Applications.</h3>
+        <p><strong>Muntaqim Ahmed</strong>, Ruizhe Ma</p>
+        <p>Integration of deep learning in healthcare has revolutionized the analysis of complex, high-dimensional, and heterogeneous data. However, traditional single-modal approaches often fail to grasp the multi-faceted nature of human health, in which genetic, environmental, lifestyle, and physiological factors interact in complex ways.</p>
+        <p class="meta"><em>Under review</em></p>
+      </article>
+      <article>
+        <h3>Evaluating Raw and Decomposed Physiological Signals for Heart Rate Forecasting in Tactical Athletes</h3>
+        <p><strong>Muntaqim Ahmed</strong>, Ruizhe Ma</p>
+        <p>This study evaluates the feasibility of short-term heart rate forecasting from wearable-derived physiological time series in tactical athletes. In particular, it examines whether decomposing signals into trend and residual components enhances predictive performance compared to modeling raw signals.</p>
+        <p class="meta"><em>Under review</em></p>
+      </article>
+    </section>
+    <section id="presentations">
+      <h2>Presentations</h2>
+      <h3>What I wish I knew</h3>
+      <p class="meta">Poster · IWS I class</p>
+      <p>I discussed two topics in web development: Sass and code documentation.</p>
+    </section>
+    <section id="background">
+      <h2>Background</h2>
+      <section id="education">
+        <h3>Education</h3>
+        <h4>PhD in Computer Science</h4>
+        <p>University of Massachusetts Lowell · 2023–present</p>
+        <h4>MS in Computer Science</h4>
+        <p>University of Massachusetts Lowell · 2023–2025</p>
+      </section>
+      <section id="experience">
+        <h3>Experience</h3>
+        <h4>Graduate Research Assistant</h4>
+        <p>University of Massachusetts Lowell · August 2023–present</p>
+        <ul>
+          <li>Developing multimodal models for classification and retrieval.</li>
+          <li>Evaluating fairness in vision-language models.</li>
+          <li>Building diffusion and transformer models for synthetic data generation.</li>
+          <li>Mitigating dataset imbalance.</li>
+        </ul>
+      </section>
+    </section>
   </main>
   <footer><div class="wrap foot"><span>© Muntaqim Ahmed</span><span>Lowell, Massachusetts</span></div></footer>
 </body>
